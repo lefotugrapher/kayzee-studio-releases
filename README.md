@@ -1,7 +1,11 @@
 # Kayzee Studio for Mac
 
-Layered photo and video effects studio. Free for 30 days, then unlock it for life with a license key from
-[Gumroad](https://mittalk.gumroad.com/l/kayzee-studio-license).
+Layered photo and video effects studio. **Free to download and free to use, forever**: every effect and preset,
+full-size picture exports, no watermark, no account.
+
+**Pro** is an optional one-time unlock ($9, lifetime) from [Gumroad](https://mittalk.gumroad.com/l/kayzee-studio-license):
+video, GIF and frame-sequence exports, new effects and presets 30 days before everyone else, and drag-to-reorder
+effects in the Layers panel. One key works for you **and a friend**.
 
 ## Download
 Get **Kayzee-Studio-x.y.z.zip** from the [latest release](https://github.com/lefotugrapher/kayzee-studio-releases/releases/latest).
@@ -12,9 +16,9 @@ Get **Kayzee-Studio-x.y.z.zip** from the [latest release](https://github.com/lef
    - open **System Settings > Privacy & Security**, scroll down, click **Open Anyway** next to Kayzee Studio, then **Open**.
    - You only do this once.
 
-## Unlock
+## Get Pro (optional)
 Buy a key on Gumroad, then in the app choose **Kayzee Studio > Enter License Key…** and paste the key from your
-receipt email. One key works on up to 3 of your Macs and includes every future update.
+receipt email. One key works on up to 6 Macs in total (yours and a friend's) and includes every future update.
 
 ## Updates
 Kayzee Studio tells you when a new version is out. Download it from here and replace the old app; your projects,
